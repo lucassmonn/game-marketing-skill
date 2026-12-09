@@ -1,0 +1,3 @@
+week_start,phase,calendar_flags,wl_adds,wl_deletes,wl_purchases_act,wl_balance_end,net_wl,delete_ratio,baseline_wl_day,excess_wl,followers_end,impressions,visits,ctr,visit_to_wl,visits_external,visits_search,visits_home,utm_visits,utm_tracked_wl,paid_tracked_wl,spend_usd,cost_per_tracked_wl,demo_players,demo_to_wl,posts_published,best_post_id,short_views_total,avg_completion,notes
+2026-11-02,coming-soon,none,140,12,0,2300,128,0.086,18,14,205,40000,1500,0.038,0.093,300,400,600,120,9,0,0,,,,2,E-0412,18000,0.31,EXAMPLE ROW (fake numbers): quiet week
+2026-11-09,coming-soon,creator-video,420,30,0,2690,390,0.071,18,294,240,70000,4200,0.060,0.100,1600,900,1300,1300,95,75,150,2.00,,,3,E-0418,210000,0.42,EXAMPLE ROW (fake numbers): creator video Wed + reddit ad test
